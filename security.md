@@ -157,6 +157,6 @@ administrador, y faltar el runtime de Visual C++.
 
 ---
 
-*Rainbow Six Siege · Actualizado 2026-12-25 · Compartido bajo licencia MIT*
+*Rainbow Six Siege · Actualizado 2026-12-26 · Compartido bajo licencia MIT*
 
-<!-- rev 2026-12-25 -->
+<!-- rev 2026-12-26 -->
